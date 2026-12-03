@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000">
+<rect width="1200" height="1000" fill="#f6f6f1"/>
+<rect width="1200" height="250" fill="#112d46"/>
+<rect y="240" width="1200" height="10" fill="#457f9c"/>
+<text x="67" y="111" font-family="Inter" font-size="60" font-weight="600" fill="#ffffff">Полупроводниковые материалы</text>
+<text x="69" y="187" font-family="Inter" font-size="48" font-weight="normal" fill="#dcecf6">Ширина запрещённой зоны</text>
+<rect x="65" y="265" width="1070" height="72" fill="#e0eaef"/>
+<text x="110" y="317" font-family="Inter" font-size="46" font-weight="600" fill="#142f43">Материал</text>
+<text x="778" y="317" font-family="Inter" font-size="46" font-weight="600" fill="#142f43">ΔE, эВ</text>
+<text x="110" y="389" font-family="Inter" font-size="46" font-weight="normal" fill="#142f43">Ge</text>
+<text x="778" y="389" font-family="Inter" font-size="52" font-weight="600" fill="#142f43">0,72</text>
+<rect x="65" y="409" width="1070" height="72" fill="#e0eaef"/>
+<text x="110" y="461" font-family="Inter" font-size="46" font-weight="normal" fill="#142f43">Si</text>
+<text x="778" y="461" font-family="Inter" font-size="52" font-weight="600" fill="#142f43">1,12</text>
+<text x="110" y="533" font-family="Inter" font-size="46" font-weight="normal" fill="#142f43">InSb</text>
+<text x="778" y="533" font-family="Inter" font-size="52" font-weight="600" fill="#142f43">0,17</text>
+<rect x="65" y="553" width="1070" height="72" fill="#e0eaef"/>
+<text x="110" y="605" font-family="Inter" font-size="46" font-weight="normal" fill="#142f43">GaAs</text>
+<text x="778" y="605" font-family="Inter" font-size="52" font-weight="600" fill="#142f43">1,42</text>
+<text x="110" y="677" font-family="Inter" font-size="46" font-weight="normal" fill="#142f43">GaP</text>
+<text x="778" y="677" font-family="Inter" font-size="52" font-weight="600" fill="#142f43">2,26</text>
+<rect x="65" y="697" width="1070" height="72" fill="#e0eaef"/>
+<text x="110" y="749" font-family="Inter" font-size="46" font-weight="normal" fill="#142f43">CdS</text>
+<text x="778" y="749" font-family="Inter" font-size="52" font-weight="600" fill="#142f43">2,42</text>
+<text x="110" y="821" font-family="Inter" font-size="46" font-weight="normal" fill="#142f43">CdSe</text>
+<text x="778" y="821" font-family="Inter" font-size="52" font-weight="600" fill="#142f43">1,70</text>
+<rect x="65" y="841" width="1070" height="72" fill="#e0eaef"/>
+<text x="110" y="893" font-family="Inter" font-size="46" font-weight="normal" fill="#142f43">PbS</text>
+<text x="778" y="893" font-family="Inter" font-size="52" font-weight="600" fill="#142f43">0,41</text>
+<text x="69" y="968" font-family="Inter" font-size="30" font-weight="normal" fill="#29495b">Таблица П1 · лабораторная работа № 40</text>
+</svg>

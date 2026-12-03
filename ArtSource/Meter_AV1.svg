@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308">
+<rect x="0" y="0" width="1200" height="308" rx="0" fill="#f0eee7" stroke="none" stroke-width="1"/>
+<rect x="7" y="6" width="1186" height="295" rx="9" fill="none" stroke="#393b39" stroke-width="1.8"/>
+<polyline points="18.000,11.000 1181.000,11.000" fill="none" stroke="#a6a39c" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="18.000,298.000 1181.000,298.000" fill="none" stroke="#a6a39c" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="589.000,16.000 589.000,291.000" fill="none" stroke="#292b2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="168" y="40" text-anchor="middle" font-family="Inter" font-size="35" font-weight="600" fill="#151d25">Амперметр</text>
+<text x="771" y="40" text-anchor="middle" font-family="Inter" font-size="35" font-weight="600" fill="#151d25">Вольтметр</text>
+<text x="1116" y="38" text-anchor="middle" font-family="Inter" font-size="35" font-weight="600" fill="#151d25">АВ1</text>
+<rect x="45" y="49" width="252" height="89" rx="4" fill="#4e4948" stroke="#918b83" stroke-width="2.0"/>
+<rect x="52" y="55" width="238" height="77" rx="2" fill="#251318" stroke="#383331" stroke-width="2.3"/>
+<rect x="620" y="49" width="252" height="89" rx="4" fill="#4e4948" stroke="#918b83" stroke-width="2.0"/>
+<rect x="627" y="55" width="238" height="77" rx="2" fill="#251318" stroke="#383331" stroke-width="2.3"/>
+<text x="352" y="75" text-anchor="start" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">2000</text>
+<text x="927" y="75" text-anchor="start" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">200</text>
+<text x="352" y="106" text-anchor="start" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">200</text>
+<text x="927" y="106" text-anchor="start" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">20</text>
+<text x="352" y="137" text-anchor="start" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">20</text>
+<text x="927" y="137" text-anchor="start" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">2</text>
+<text x="481" y="155" text-anchor="middle" font-family="Inter" font-size="22" font-weight="600" fill="#151d25">Предел</text>
+<text x="1056" y="155" text-anchor="middle" font-family="Inter" font-size="22" font-weight="600" fill="#151d25">Предел</text>
+<rect x="46" y="151" width="47.12" height="33.44" rx="3.04" fill="none" stroke="#494943" stroke-width="1.0639999999999998"/>
+<text x="68.8" y="168.48" text-anchor="middle" font-family="Liberation Serif" font-size="16.72" font-weight="bold" fill="#494943">ЛТЭ</text>
+<text x="68.8" y="179.88" text-anchor="middle" font-family="Liberation Sans" font-size="9.120000000000001" font-weight="normal" fill="#494943">НГТУ</text>
+<text x="79" y="281" text-anchor="middle" font-family="Inter" font-size="27" font-weight="600" fill="#151d25">Сеть</text>
+<text x="209" y="209" text-anchor="middle" font-family="Inter" font-size="32" font-weight="normal" fill="#151d25">*</text>
+<text x="290" y="209" text-anchor="middle" font-family="Inter" font-size="32" font-weight="600" fill="#151d25">I</text>
+<text x="1014" y="209" text-anchor="middle" font-family="Inter" font-size="32" font-weight="normal" fill="#151d25">*</text>
+<text x="1101" y="209" text-anchor="middle" font-family="Inter" font-size="32" font-weight="600" fill="#151d25">U</text>
+<text x="430" y="208" text-anchor="start" font-family="Inter" font-size="21" font-weight="600" fill="#151d25">мА</text>
+<text x="430" y="235" text-anchor="start" font-family="Inter" font-size="21" font-weight="600" fill="#151d25">мкА</text>
+<text x="692" y="208" text-anchor="start" font-family="Inter" font-size="21" font-weight="600" fill="#151d25">В</text>
+<text x="692" y="235" text-anchor="start" font-family="Inter" font-size="21" font-weight="600" fill="#151d25">мВ</text>
+<polyline points="474.000,203.000 539.000,203.000" fill="none" stroke="#292b2a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="474.000,230.000 539.000,230.000" fill="none" stroke="#292b2a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

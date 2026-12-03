@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308">
+<rect x="0" y="0" width="1200" height="308" rx="0" fill="#f0eee7" stroke="none" stroke-width="1"/>
+<rect x="7" y="6" width="1186" height="295" rx="9" fill="none" stroke="#393b39" stroke-width="1.8"/>
+<polyline points="18.000,11.000 1181.000,11.000" fill="none" stroke="#a6a39c" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="18.000,298.000 1181.000,298.000" fill="none" stroke="#a6a39c" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="84" y="49" text-anchor="middle" font-family="Inter" font-size="37" font-weight="600" fill="#151d25">ГН3</text>
+<rect x="48" y="92" width="58.9" height="41.8" rx="3.8" fill="none" stroke="#494943" stroke-width="1.3299999999999998"/>
+<text x="76.5" y="113.85" text-anchor="middle" font-family="Liberation Serif" font-size="20.9" font-weight="bold" fill="#494943">ЛТЭ</text>
+<text x="76.5" y="128.1" text-anchor="middle" font-family="Liberation Sans" font-size="11.399999999999999" font-weight="normal" fill="#494943">НГТУ</text>
+<polyline points="156.000,14.000 156.000,291.000" fill="none" stroke="#292b2a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="485.000,14.000 485.000,291.000" fill="none" stroke="#292b2a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="735.000,14.000 735.000,291.000" fill="none" stroke="#292b2a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="38" text-anchor="middle" font-family="Inter" font-size="25" font-weight="600" fill="#151d25">Генератор</text>
+<text x="320" y="64" text-anchor="middle" font-family="Inter" font-size="25" font-weight="600" fill="#151d25">напряжения/тока</text>
+<text x="226" y="160" text-anchor="middle" font-family="Inter" font-size="28" font-weight="600" fill="#151d25">−</text>
+<text x="331" y="160" text-anchor="middle" font-family="Inter" font-size="28" font-weight="600" fill="#151d25">+</text>
+<text x="205" y="193" text-anchor="start" font-family="Inter" font-size="22" font-weight="normal" fill="#151d25">0…10 В</text>
+<text x="205" y="219" text-anchor="start" font-family="Inter" font-size="22" font-weight="normal" fill="#151d25">0…20 мА</text>
+<text x="324" y="254" text-anchor="start" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">ИН</text>
+<text x="324" y="283" text-anchor="start" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">ГТ</text>
+<polyline points="366.821,196.045 367.834,192.925 369.063,189.883 370.501,186.935 372.142,184.094 373.976,181.374 375.996,178.789 378.191,176.351 380.551,174.072 383.064,171.963 385.718,170.035 388.500,168.297 391.397,166.757 394.393,165.422 397.476,164.300 400.630,163.396 403.839,162.714 407.087,162.257 410.360,162.029 413.640,162.029 416.913,162.257 420.161,162.714 423.370,163.396 426.524,164.300 429.607,165.422 432.603,166.757 435.500,168.297 438.282,170.035 440.936,171.963 443.449,174.072 445.809,176.351 448.004,178.789 450.024,181.374 451.858,184.094 453.499,186.935 454.937,189.883 456.166,192.925 457.179,196.045" fill="none" stroke="#292b2a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="454.937,189.883 458.179,198.045 460.179,188.045" fill="none" stroke="#292b2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="282" text-anchor="middle" font-family="Inter" font-size="27" font-weight="600" fill="#151d25">Сеть</text>
+<text x="607" y="46" text-anchor="middle" font-family="Inter" font-size="19" font-weight="600" fill="#151d25">Генератор напряжения</text>
+<text x="545" y="153" text-anchor="middle" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">−</text>
+<text x="648" y="153" text-anchor="middle" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">+</text>
+<text x="604" y="199" text-anchor="middle" font-family="Inter" font-size="20" font-weight="normal" fill="#151d25">0…±10 В</text>
+<polyline points="610.627,231.423 611.533,228.635 612.631,225.917 613.916,223.282 615.382,220.743 617.021,218.313 618.826,216.003 620.788,213.824 622.897,211.788 625.142,209.904 627.514,208.180 630.000,206.627 632.588,205.251 635.267,204.058 638.021,203.056 640.839,202.248 643.707,201.638 646.610,201.230 649.534,201.026 652.466,201.026 655.390,201.230 658.293,201.638 661.161,202.248 663.979,203.056 666.733,204.058 669.412,205.251 672.000,206.627 674.486,208.180 676.858,209.904 679.103,211.788 681.212,213.824 683.174,216.003 684.979,218.313 686.618,220.743 688.084,223.282 689.369,225.917 690.467,228.635 691.373,231.423" fill="none" stroke="#292b2a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="689.369,225.917 692.373,233.423 694.373,223.423" fill="none" stroke="#292b2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="952" y="39" text-anchor="middle" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">Генератор переменного</text>
+<text x="952" y="64" text-anchor="middle" font-family="Inter" font-size="23" font-weight="600" fill="#151d25">напряжения</text>
+<rect x="759" y="85" width="150" height="190" rx="0" fill="none" stroke="#484845" stroke-width="1"/>
+<text x="773" y="111" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">№</text>
+<text x="820" y="111" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">F, кГц</text>
+<text x="773" y="140" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">1</text>
+<text x="820" y="140" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">0,01</text>
+<text x="773" y="169" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">2</text>
+<text x="820" y="169" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">0,1</text>
+<text x="773" y="198" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">3</text>
+<text x="820" y="198" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">1</text>
+<text x="773" y="227" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">4</text>
+<text x="820" y="227" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">10</text>
+<text x="773" y="256" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">5</text>
+<text x="820" y="256" text-anchor="start" font-family="Inter" font-size="17" font-weight="normal" fill="#151d25">100</text>
+<text x="950" y="157" text-anchor="middle" font-family="Inter" font-size="50" font-weight="600" fill="#151d25">F</text>
+<text x="1117" y="183" text-anchor="middle" font-family="Inter" font-size="34" font-weight="normal" fill="#151d25">~</text>
+<text x="1118" y="210" text-anchor="middle" font-family="Inter" font-size="18" font-weight="normal" fill="#151d25">0…1 В</text>
+</svg>

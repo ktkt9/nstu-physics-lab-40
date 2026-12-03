@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308">
+<rect x="0" y="0" width="1200" height="308" rx="0" fill="#e8e5db" stroke="none" stroke-width="1"/>
+<rect x="7" y="6" width="1186" height="295" rx="9" fill="none" stroke="#393b39" stroke-width="1.8"/>
+<polyline points="18.000,11.000 1181.000,11.000" fill="none" stroke="#a6a39c" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="18.000,298.000 1181.000,298.000" fill="none" stroke="#a6a39c" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="623.000,14.000 623.000,291.000" fill="none" stroke="#292b2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="136" y="42" text-anchor="middle" font-family="Liberation Serif" font-size="36" font-weight="bold" fill="#232527">ИПС1</text>
+<rect x="49" y="57" width="259" height="87" rx="2" fill="#392128" stroke="#72716d" stroke-width="3"/>
+<text x="470" y="56" text-anchor="middle" font-family="Liberation Serif" font-size="31" font-weight="bold" fill="#232527">Излучатели</text>
+<text x="412" y="117" text-anchor="middle" font-family="Liberation Serif" font-size="47" font-weight="normal" fill="#232527">λ</text>
+<text x="938" y="53" text-anchor="middle" font-family="Liberation Serif" font-size="29" font-weight="bold" fill="#232527">Генераторы</text>
+<text x="938" y="81" text-anchor="middle" font-family="Liberation Serif" font-size="27" font-weight="bold" fill="#232527">напряжения</text>
+<text x="784" y="218" text-anchor="middle" font-family="Liberation Serif" font-size="25" font-weight="normal" fill="#232527">0…6,3 В</text>
+<text x="1058" y="218" text-anchor="middle" font-family="Liberation Serif" font-size="25" font-weight="normal" fill="#232527">0…20 В</text>
+<polyline points="722.053,136.391 723.196,132.873 724.582,129.443 726.204,126.118 728.053,122.914 730.122,119.847 732.400,116.932 734.875,114.183 737.536,111.613 740.370,109.235 743.363,107.061 746.500,105.101 749.766,103.364 753.146,101.859 756.622,100.594 760.178,99.574 763.797,98.805 767.460,98.290 771.150,98.032 774.850,98.032 778.540,98.290 782.203,98.805 785.822,99.574 789.378,100.594 792.854,101.859 796.234,103.364 799.500,105.101 802.637,107.061 805.630,109.235 808.464,111.613 811.125,114.183 813.600,116.932 815.878,119.847 817.947,122.914 819.796,126.118 821.418,129.443 822.804,132.873 823.947,136.391" fill="none" stroke="#292b2a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="821.418,129.443 824.947,138.391 826.947,128.391" fill="none" stroke="#292b2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1001.053,136.391 1002.196,132.873 1003.582,129.443 1005.204,126.118 1007.053,122.914 1009.122,119.847 1011.400,116.932 1013.875,114.183 1016.536,111.613 1019.370,109.235 1022.363,107.061 1025.500,105.101 1028.766,103.364 1032.146,101.859 1035.622,100.594 1039.178,99.574 1042.797,98.805 1046.460,98.290 1050.150,98.032 1053.850,98.032 1057.540,98.290 1061.203,98.805 1064.822,99.574 1068.378,100.594 1071.854,101.859 1075.234,103.364 1078.500,105.101 1081.637,107.061 1084.630,109.235 1087.464,111.613 1090.125,114.183 1092.600,116.932 1094.878,119.847 1096.947,122.914 1098.796,126.118 1100.418,129.443 1101.804,132.873 1102.947,136.391" fill="none" stroke="#292b2a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1100.418,129.443 1103.947,138.391 1105.947,128.391" fill="none" stroke="#292b2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="684" y="267" text-anchor="middle" font-family="Liberation Serif" font-size="25" font-weight="bold" fill="#232527">−</text>
+<text x="870" y="267" text-anchor="middle" font-family="Liberation Serif" font-size="25" font-weight="bold" fill="#232527">+</text>
+<text x="955" y="267" text-anchor="middle" font-family="Liberation Serif" font-size="25" font-weight="bold" fill="#232527">−</text>
+<text x="1146" y="267" text-anchor="middle" font-family="Liberation Serif" font-size="25" font-weight="bold" fill="#232527">+</text>
+<rect x="53" y="158" width="52.08" height="36.96" rx="3.36" fill="none" stroke="#494943" stroke-width="1.176"/>
+<text x="78.2" y="177.32" text-anchor="middle" font-family="Liberation Serif" font-size="18.48" font-weight="bold" fill="#494943">ЛТЭ</text>
+<text x="78.2" y="189.92" text-anchor="middle" font-family="Liberation Sans" font-size="10.08" font-weight="normal" fill="#494943">НГТУ</text>
+<text x="82" y="282" text-anchor="middle" font-family="Liberation Serif" font-size="24" font-weight="bold" fill="#232527">Сеть</text>
+<polyline points="464.859,210.769 465.895,207.583 467.150,204.477 468.619,201.465 470.294,198.564 472.167,195.786 474.230,193.146 476.472,190.656 478.882,188.329 481.448,186.175 484.159,184.206 487.000,182.431 489.958,180.858 493.019,179.495 496.167,178.349 499.388,177.426 502.665,176.729 505.983,176.263 509.325,176.029 512.675,176.029 516.017,176.263 519.335,176.729 522.612,177.426 525.833,178.349 528.981,179.495 532.042,180.858 535.000,182.431 537.841,184.206 540.552,186.175 543.118,188.329 545.528,190.656 547.770,193.146 549.833,195.786 551.706,198.564 553.381,201.465 554.850,204.477 556.105,207.583 557.141,210.769" fill="none" stroke="#292b2a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="554.850,204.477 558.141,212.769 560.141,202.769" fill="none" stroke="#292b2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="501" y="282" text-anchor="middle" font-family="Liberation Serif" font-size="19" font-weight="normal" fill="#232527">Уст. J₀</text>
+</svg>
